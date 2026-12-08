@@ -1,0 +1,21 @@
+{
+  "name": "college-placement-platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "ai-services",
+    "shared"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "seed": "cd database && npx tsx seed.ts",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "lint": "echo 'add linters per workspace'",
+    "start": "echo 'Run: npm run dev:backend (in terminal 1) and npm run dev:frontend (in terminal 2)'"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0"
+  }
+}
